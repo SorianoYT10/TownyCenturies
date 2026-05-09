@@ -1,0 +1,21 @@
+menu_title: '&8Система Веков'
+size: 27
+open_command:
+  - centuries
+
+items:
+
+  primitive:
+    material: WOODEN_PICKAXE
+    slot: 11
+    display_name: '&6Primitive Age'
+
+  medieval:
+    material: IRON_SWORD
+    slot: 13
+    display_name: '&fMedieval Age'
+
+  industrial:
+    material: HOPPER
+    slot: 15
+    display_name: '&7Industrial Age'

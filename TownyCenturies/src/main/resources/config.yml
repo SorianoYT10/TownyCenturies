@@ -1,0 +1,28 @@
+ages:
+  primitive:
+    id: 1
+    display: "Primitive Age"
+    price: 50000
+    blocked:
+      - IRON_INGOT
+      - REDSTONE
+      - HOPPER
+
+  medieval:
+    id: 2
+    display: "Medieval Age"
+    price: 150000
+    blocked:
+      - NETHERITE_INGOT
+
+  industrial:
+    id: 3
+    display: "Industrial Age"
+    price: 500000
+    blocked: []
+
+  modern:
+    id: 4
+    display: "Modern Age"
+    price: 2000000
+    blocked: []

@@ -1,0 +1,9 @@
+name: TownyCenturies
+version: 1.0
+main: me.shadow.townycenturies.TownyCenturies
+api-version: 1.20
+depend: [Towny, Vault]
+
+commands:
+  century:
+    description: Main century command
